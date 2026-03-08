@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Today's best tech deals on Amazon — laptops, headphones, phones and more. Updated daily by TrueTechRate."/>
+  <title>Hot Deals — TrueTechRate</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <section style="background:linear-gradient(135deg,var(--bg2) 0%,var(--surface) 100%);border-bottom:1px solid var(--border-soft);padding:3.5rem 7% 2.5rem;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 30px,rgba(255,191,0,0.015) 30px,rgba(255,191,0,0.015) 31px);pointer-events:none;"></div>
+    <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;">
+      <span class="section-tag">Updated Daily</span>
+      <span class="badge badge-hot">🔥 Live Deals</span>
+    </div>
+    <h1 class="section-title">Today's Best Tech Deals</h1>
+    <p class="section-sub">Hand-picked Amazon deals on tech we've actually reviewed. All links are affiliate — we earn a small commission at no extra cost to you.</p>
+    <p style="font-size:0.72rem;color:var(--text-dim);margin-top:1rem;">Last updated: June 8, 2025 · Prices change frequently — always verify on Amazon.</p>
+  </section>
+
+  <!-- DEAL OF THE DAY -->
+  <section class="section" style="background:var(--bg);">
+    <span class="section-tag">Deal of the Day</span>
+    <div style="background:linear-gradient(135deg,var(--surface) 0%,var(--surface2) 100%);border:1px solid var(--gold-dim);border-radius:var(--radius-lg);padding:2.5rem;display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:center;margin-top:1rem;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+      <div style="font-size:4rem;">💻</div>
+      <div>
+        <div style="font-size:0.65rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.3rem;">Apple · Laptops</div>
+        <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--text);margin-bottom:0.4rem;">MacBook Air M3 (16GB)</div>
+        <div style="color:var(--gold);font-size:0.9rem;margin-bottom:0.6rem;">★★★★★ 9.4/10 — Editor's Pick</div>
+        <p style="font-size:0.875rem;color:var(--text-mid);max-width:500px;line-height:1.6;">The best laptop for most people just dropped to its lowest price. 18-hour battery, silent fanless design, M3 performance.</p>
+      </div>
+      <div style="text-align:right;min-width:160px;">
+        <div style="font-size:0.72rem;color:var(--text-dim);text-decoration:line-through;margin-bottom:0.2rem;">Was $1,299</div>
+        <div style="font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--gold);margin-bottom:0.8rem;">$999</div>
+        <span class="badge badge-hot" style="display:block;text-align:center;margin-bottom:0.8rem;">Save $300</span>
+        <a href="#" style="display:block;background:var(--gold);color:var(--bg);padding:0.8rem 1.2rem;border-radius:6px;font-size:0.76rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;text-align:center;transition:background 0.2s;" onmouseenter="this.style.background='var(--olive)'" onmouseleave="this.style.background='var(--gold)'">🛒 Buy on Amazon</a>
+        <div style="font-size:0.62rem;color:var(--text-dim);margin-top:0.5rem;">* Affiliate link</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL DEALS GRID -->
+  <section class="section" style="background:var(--bg2);">
+    <div class="section-header-row">
+      <div>
+        <span class="section-tag">All Deals</span>
+        <h2 class="section-title">More Top Picks</h2>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button onclick="filterDeals('all')" style="background:var(--gold);color:var(--bg);border:none;cursor:pointer;border-radius:6px;padding:0.4rem 0.9rem;font-size:0.72rem;font-weight:700;font-family:var(--font-ui);">All</button>
+        <button onclick="filterDeals('laptops')" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 0.9rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">Laptops</button>
+        <button onclick="filterDeals('audio')" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 0.9rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">Audio</button>
+        <button onclick="filterDeals('phones')" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 0.9rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">Phones</button>
+        <button onclick="filterDeals('gaming')" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 0.9rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">Gaming</button>
+      </div>
+    </div>
+
+    <div id="deals-grid" class="grid-3">
+
+      <!-- DEAL CARD: Sony -->
+      <div class="deal-card" data-cat="audio" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s;" onmouseenter="this.style.transform='translateY(-4px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.8rem;">
+          <div style="font-size:2.2rem;">🎧</div>
+          <span class="badge badge-hot">Save $80</span>
+        </div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.2rem;">Sony · Headphones</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;">WH-1000XM5</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-bottom:0.7rem;">★★★★★ 9.2/10</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;">Best ANC headphones. 30hr battery, multipoint Bluetooth, class-leading noise cancellation.</p>
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;">
+          <span style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold);">$279</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);text-decoration:line-through;">$359</span>
+        </div>
+        <a href="#" class="amazon-btn">🛒 Buy on Amazon</a>
+        <div class="amazon-badge">* Affiliate link</div>
+      </div>
+
+      <!-- DEAL CARD: Samsung -->
+      <div class="deal-card" data-cat="phones" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s;" onmouseenter="this.style.transform='translateY(-4px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.8rem;">
+          <div style="font-size:2.2rem;">📱</div>
+          <span class="badge badge-lav">Low Stock</span>
+        </div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.2rem;">Samsung · Smartphones</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;">Galaxy S25 Ultra</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-bottom:0.7rem;">★★★★★ 9.0/10</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;">Flagship Android with built-in S Pen, 200MP camera system, and Galaxy AI.</p>
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;">
+          <span style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold);">$1,099</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);text-decoration:line-through;">$1,299</span>
+        </div>
+        <a href="#" class="amazon-btn">🛒 Buy on Amazon</a>
+        <div class="amazon-badge">* Affiliate link</div>
+      </div>
+
+      <!-- DEAL CARD: Razer -->
+      <div class="deal-card" data-cat="gaming" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s;" onmouseenter="this.style.transform='translateY(-4px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.8rem;">
+          <div style="font-size:2.2rem;">🎮</div>
+          <span class="badge badge-hot">Save $50</span>
+        </div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.2rem;">Razer · Gaming</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;">BlackShark V2 Pro</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-bottom:0.7rem;">★★★★★ 9.1/10</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;">Wireless gaming headset with 70hr battery, THX Spatial Audio, and pro-grade microphone.</p>
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;">
+          <span style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold);">$129</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);text-decoration:line-through;">$179</span>
+        </div>
+        <a href="#" class="amazon-btn">🛒 Buy on Amazon</a>
+        <div class="amazon-badge">* Affiliate link</div>
+      </div>
+
+      <!-- DEAL CARD: Apple Watch -->
+      <div class="deal-card" data-cat="wearables" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s;" onmouseenter="this.style.transform='translateY(-4px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.8rem;">
+          <div style="font-size:2.2rem;">⌚</div>
+          <span class="badge badge-gold">Best Seller</span>
+        </div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.2rem;">Apple · Wearables</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;">Apple Watch Series 10</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-bottom:0.7rem;">★★★★★ 8.9/10</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;">Thinnest Apple Watch ever. Sleep apnea detection, crash detection, and bright always-on display.</p>
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;">
+          <span style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold);">$349</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);text-decoration:line-through;">$399</span>
+        </div>
+        <a href="#" class="amazon-btn">🛒 Buy on Amazon</a>
+        <div class="amazon-badge">* Affiliate link</div>
+      </div>
+
+      <!-- DEAL CARD: AirPods -->
+      <div class="deal-card" data-cat="audio" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s;" onmouseenter="this.style.transform='translateY(-4px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.8rem;">
+          <div style="font-size:2.2rem;">🎵</div>
+          <span class="badge badge-hot">Save $50</span>
+        </div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.2rem;">Apple · Audio</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;">AirPods Pro 2</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-bottom:0.7rem;">★★★★☆ 8.5/10</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;">Best ANC earbuds for iPhone users. H2 chip, hearing health features, and best-in-class fit.</p>
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;">
+          <span style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold);">$199</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);text-decoration:line-through;">$249</span>
+        </div>
+        <a href="#" class="amazon-btn">🛒 Buy on Amazon</a>
+        <div class="amazon-badge">* Affiliate link</div>
+      </div>
+
+      <!-- DEAL CARD: Logitech -->
+      <div class="deal-card" data-cat="gaming" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s;" onmouseenter="this.style.transform='translateY(-4px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.8rem;">
+          <div style="font-size:2.2rem;">🖱️</div>
+          <span class="badge badge-lav">Editor's Pick</span>
+        </div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.2rem;">Logitech · Gaming</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:0.3rem;">G Pro X Superlight 2</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-bottom:0.7rem;">★★★★☆ 8.5/10</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;">60g, HERO 2 sensor, 95hr battery. The lightest and most precise gaming mouse ever made.</p>
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;">
+          <span style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold);">$129</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);text-decoration:line-through;">$159</span>
+        </div>
+        <a href="#" class="amazon-btn">🛒 Buy on Amazon</a>
+        <div class="amazon-badge">* Affiliate link</div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="shared.js"></script>
+<script>
+function filterDeals(cat) {
+  const cards = document.querySelectorAll('.deal-card');
+  cards.forEach(c => {
+    c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none';
+  });
+  document.querySelectorAll('[onclick^="filterDeals"]').forEach(btn => {
+    const isCurrent = btn.getAttribute('onclick').includes(`'${cat}'`);
+    btn.style.background = isCurrent ? 'var(--gold)' : 'var(--surface)';
+    btn.style.color = isCurrent ? 'var(--bg)' : 'var(--text-mid)';
+    btn.style.border = isCurrent ? 'none' : '1px solid var(--border)';
+  });
+}
+</script>
+</body>
+</html>

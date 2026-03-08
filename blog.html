@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="TrueTechRate blog — buying guides, comparisons, and the latest tech news."/>
+  <title>Blog — TrueTechRate</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <section style="background:var(--bg2);border-bottom:1px solid var(--border-soft);padding:3.5rem 7% 2.5rem;">
+    <span class="section-tag">Blog</span>
+    <h1 class="section-title">Buying Guides & Reviews</h1>
+    <p class="section-sub">In-depth comparisons, buying guides, and honest reviews to help you make smarter tech decisions.</p>
+    <!-- Category filter -->
+    <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1.5rem;">
+      <button onclick="filterPosts('all')" class="filter-btn active-filter" style="background:var(--gold);color:var(--bg);border:none;cursor:pointer;border-radius:6px;padding:0.4rem 1rem;font-size:0.72rem;font-weight:700;font-family:var(--font-ui);">All</button>
+      <button onclick="filterPosts('laptops')" class="filter-btn" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 1rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">💻 Laptops</button>
+      <button onclick="filterPosts('smartphones')" class="filter-btn" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 1rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">📱 Smartphones</button>
+      <button onclick="filterPosts('audio')" class="filter-btn" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 1rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">🎧 Audio</button>
+      <button onclick="filterPosts('wearables')" class="filter-btn" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 1rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">⌚ Wearables</button>
+      <button onclick="filterPosts('gaming')" class="filter-btn" style="background:var(--surface);color:var(--text-mid);border:1px solid var(--border);cursor:pointer;border-radius:6px;padding:0.4rem 1rem;font-size:0.72rem;font-weight:600;font-family:var(--font-ui);">🎮 Gaming</button>
+    </div>
+  </section>
+
+  <!-- FEATURED POST -->
+  <section class="section" style="background:var(--bg);">
+    <a href="article.html" id="featured-post" style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;text-decoration:none;color:inherit;position:relative;overflow:hidden;transition:border-color 0.2s,box-shadow 0.2s;" onmouseenter="this.style.borderColor='var(--gold-dim)';this.style.boxShadow='var(--shadow-lg)'" onmouseleave="this.style.borderColor='var(--border)';this.style.boxShadow=''">
+      <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--lavender));"></div>
+      <div style="background:linear-gradient(135deg,#1a1500,#3d2e00);border-radius:10px;height:260px;display:flex;align-items:center;justify-content:center;font-size:5rem;">💻</div>
+      <div>
+        <div style="display:flex;gap:0.6rem;margin-bottom:1rem;">
+          <span class="badge badge-gold">Featured</span>
+          <span class="post-cat" style="margin:0;">Laptops</span>
+        </div>
+        <h2 style="font-family:var(--font-display);font-size:1.7rem;font-weight:700;letter-spacing:-0.02em;line-height:1.2;color:var(--text);margin-bottom:0.8rem;">MacBook Air M3 vs Dell XPS 15: Which Should You Buy in 2025?</h2>
+        <p style="font-size:0.9rem;color:var(--text-mid);line-height:1.7;margin-bottom:1.2rem;">Two of the best laptops money can buy. We spent 4 weeks with both and tested them across 10 real-world scenarios: creative work, coding, video calls, travel, and battery life.</p>
+        <div style="font-size:0.75rem;color:var(--text-dim);display:flex;gap:0.5rem;align-items:center;">June 5, 2025 <div style="width:3px;height:3px;border-radius:50%;background:var(--text-dim);"></div> 10 min read <div style="width:3px;height:3px;border-radius:50%;background:var(--text-dim);"></div> By TrueTechRate</div>
+      </div>
+    </a>
+  </section>
+
+  <!-- POSTS GRID -->
+  <section class="section" style="background:var(--bg2);">
+    <div id="posts-grid" class="grid-3">
+
+      <a href="article.html" class="post-card" data-cat="gaming">
+        <div class="post-thumb t-gaming">🎮</div>
+        <div class="post-body">
+          <span class="post-cat">Gaming</span>
+          <h3 class="post-title">Best Gaming Headsets Under $100 — Ranked for 2025</h3>
+          <p class="post-excerpt">Great sound doesn't have to cost a fortune. We tested 8 budget gaming headsets and ranked every single one.</p>
+          <div class="post-meta">May 30, 2025<div class="post-meta-dot"></div>8 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="smartphones">
+        <div class="post-thumb t-phones">📱</div>
+        <div class="post-body">
+          <span class="post-cat">Smartphones</span>
+          <h3 class="post-title">iPhone 16 vs Samsung Galaxy S25: Complete 2025 Comparison</h3>
+          <p class="post-excerpt">The two biggest phones of the year, tested head-to-head. Camera, battery, performance, and value.</p>
+          <div class="post-meta">May 22, 2025<div class="post-meta-dot"></div>12 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="audio">
+        <div class="post-thumb t-audio">🎧</div>
+        <div class="post-body">
+          <span class="post-cat">Audio</span>
+          <h3 class="post-title">Sony WH-1000XM5 vs Bose QC Ultra: ANC Showdown</h3>
+          <p class="post-excerpt">The two best ANC headphones in the world, tested over 30 days. Which one deserves your money?</p>
+          <div class="post-meta">May 15, 2025<div class="post-meta-dot"></div>9 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="wearables">
+        <div class="post-thumb t-wear">⌚</div>
+        <div class="post-body">
+          <span class="post-cat">Wearables</span>
+          <h3 class="post-title">Best Smartwatches Under $300 in 2025 — Every Option Ranked</h3>
+          <p class="post-excerpt">From fitness trackers to full smartwatches — we tested every major option under $300 so you don't have to.</p>
+          <div class="post-meta">May 8, 2025<div class="post-meta-dot"></div>11 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="laptops">
+        <div class="post-thumb t-laptops">💻</div>
+        <div class="post-body">
+          <span class="post-cat">Laptops</span>
+          <h3 class="post-title">5 Best Laptops for Students in 2025 — Every Budget Covered</h3>
+          <p class="post-excerpt">Whether you're on a $400 budget or $1,200, we've found the best student laptop for every price point.</p>
+          <div class="post-meta">Apr 30, 2025<div class="post-meta-dot"></div>9 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="gaming">
+        <div class="post-thumb t-gaming">🖥️</div>
+        <div class="post-body">
+          <span class="post-cat">Gaming</span>
+          <h3 class="post-title">Best 4K Gaming Monitors 2025 — Tested & Ranked</h3>
+          <p class="post-excerpt">High refresh rate, accurate colours, G-Sync or FreeSync — we tested the best 4K monitors for gaming.</p>
+          <div class="post-meta">Apr 22, 2025<div class="post-meta-dot"></div>10 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="smartphones">
+        <div class="post-thumb t-phones">📱</div>
+        <div class="post-body">
+          <span class="post-cat">Smartphones</span>
+          <h3 class="post-title">Google Pixel 9a Full Review — The Best Budget Android?</h3>
+          <p class="post-excerpt">Google's most affordable flagship. We tested the camera, battery, software and long-term durability.</p>
+          <div class="post-meta">Apr 14, 2025<div class="post-meta-dot"></div>8 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="audio">
+        <div class="post-thumb t-audio">🎵</div>
+        <div class="post-body">
+          <span class="post-cat">Audio</span>
+          <h3 class="post-title">AirPods Pro 2 Review — Still the Best Earbuds for iPhone Users?</h3>
+          <p class="post-excerpt">Two years on, do the AirPods Pro 2 still hold up? We re-tested them against the latest competition.</p>
+          <div class="post-meta">Apr 5, 2025<div class="post-meta-dot"></div>7 min read</div>
+        </div>
+      </a>
+
+      <a href="article.html" class="post-card" data-cat="wearables">
+        <div class="post-thumb t-wear">⌚</div>
+        <div class="post-body">
+          <span class="post-cat">Wearables</span>
+          <h3 class="post-title">Apple Watch Series 10 Review — Should You Upgrade?</h3>
+          <p class="post-excerpt">Thinner design, larger display, sleep apnea detection. But is it enough of a reason to upgrade?</p>
+          <div class="post-meta">Mar 28, 2025<div class="post-meta-dot"></div>8 min read</div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="shared.js"></script>
+<script>
+function filterPosts(cat) {
+  const cards = document.querySelectorAll('#posts-grid .post-card');
+  cards.forEach(c => {
+    c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none';
+  });
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    const isCurrent = btn.getAttribute('onclick').includes(`'${cat}'`);
+    btn.style.background = isCurrent ? 'var(--gold)' : 'var(--surface)';
+    btn.style.color = isCurrent ? 'var(--bg)' : 'var(--text-mid)';
+    btn.style.border = isCurrent ? 'none' : '1px solid var(--border)';
+  });
+}
+</script>
+</body>
+</html>

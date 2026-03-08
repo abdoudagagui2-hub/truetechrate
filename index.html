@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="TrueTechRate — Honest, in-depth tech reviews and the best Amazon deals on laptops, phones, headphones, wearables and gaming gear."/>
+  <title>TrueTechRate — Honest Tech Reviews & Best Deals</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<div class="page">
+
+  <!-- ── HERO ── -->
+  <section style="min-height:92vh;display:grid;grid-template-columns:1.1fr 0.9fr;align-items:center;padding:4rem 7% 5rem;gap:4rem;background:var(--bg);position:relative;overflow:hidden;">
+    <!-- bg glow -->
+    <div style="position:absolute;width:700px;height:700px;background:radial-gradient(circle,rgba(255,191,0,0.07) 0%,transparent 70%);top:-200px;right:-150px;pointer-events:none;"></div>
+    <div style="position:absolute;width:400px;height:400px;background:radial-gradient(circle,rgba(224,176,255,0.07) 0%,transparent 70%);bottom:0;left:5%;pointer-events:none;"></div>
+
+    <div class="anim-1">
+      <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:1.5rem;">
+        <span class="section-tag">Trusted Reviews</span>
+        <span class="badge badge-hot">New Reviews Weekly</span>
+      </div>
+      <h1 style="font-family:var(--font-display);font-size:clamp(3rem,5.5vw,4.8rem);font-weight:700;line-height:1.05;letter-spacing:-0.03em;color:var(--text);margin-bottom:1.5rem;">
+        Tech reviews you can <em style="color:var(--gold);font-style:italic;">actually</em> trust.
+      </h1>
+      <p style="font-size:1.05rem;color:var(--text-mid);max-width:500px;line-height:1.8;margin-bottom:2.5rem;">
+        We buy, test, and rate every gadget ourselves. No brand deals. No PR samples. Just honest scores and the best Amazon prices — so you never waste a penny.
+      </p>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem;">
+        <a href="categories.html" class="btn btn-gold">Browse Reviews</a>
+        <a href="deals.html" class="btn btn-outline">🔥 Today's Deals</a>
+      </div>
+      <div style="display:flex;gap:2.5rem;padding-top:2rem;border-top:1px solid var(--border-soft);">
+        <div><div style="font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--gold);">150+</div><div style="font-size:0.7rem;color:var(--text-dim);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-top:2px;">Products Tested</div></div>
+        <div><div style="font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--gold);">4.9★</div><div style="font-size:0.7rem;color:var(--text-dim);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-top:2px;">Reader Rating</div></div>
+        <div><div style="font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--gold);">80k</div><div style="font-size:0.7rem;color:var(--text-dim);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-top:2px;">Monthly Readers</div></div>
+      </div>
+    </div>
+
+    <!-- Hero cards -->
+    <div class="anim-2" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.4rem;position:relative;overflow:hidden;transition:transform 0.2s;animation:fadeUp 0.6s 0.2s both;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform=''">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);"></div>
+        <div style="font-size:1.8rem;margin-bottom:0.7rem;">💻</div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;">Editor's Pick</div>
+        <div style="font-family:var(--font-display);font-size:1.05rem;font-weight:700;color:var(--text);margin:0.2rem 0;">MacBook Air M3</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-top:0.3rem;">★★★★★ 9.4</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.4rem;position:relative;overflow:hidden;grid-row:span 2;animation:fadeUp 0.6s 0.3s both;transition:transform 0.2s;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform=''">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:var(--lavender);"></div>
+        <span class="badge badge-lav" style="position:absolute;top:1rem;right:1rem;">Top Rated</span>
+        <div style="font-size:2rem;margin-bottom:0.8rem;margin-top:0.5rem;">🎧</div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;">Best ANC 2025</div>
+        <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--text);margin:0.3rem 0;">Sony WH-1000XM5</div>
+        <div style="font-size:0.82rem;color:var(--text-mid);margin-top:0.5rem;line-height:1.5;">Industry-leading noise cancellation. The definitive commuter headphone.</div>
+        <div style="color:var(--gold);font-size:0.85rem;margin-top:0.6rem;">★★★★★ 9.2</div>
+        <a href="blog.html" style="display:block;text-align:center;background:var(--gold);color:var(--bg);padding:0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;text-decoration:none;margin-top:1rem;letter-spacing:0.08em;text-transform:uppercase;">Read Review</a>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.4rem;position:relative;overflow:hidden;animation:fadeUp 0.6s 0.4s both;transition:transform 0.2s;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform=''">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);"></div>
+        <div style="font-size:1.8rem;margin-bottom:0.7rem;">📱</div>
+        <div style="font-size:0.6rem;color:var(--text-dim);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;">Best Value</div>
+        <div style="font-family:var(--font-display);font-size:1.05rem;font-weight:700;color:var(--text);margin:0.2rem 0;">Google Pixel 9a</div>
+        <div style="color:var(--gold);font-size:0.8rem;margin-top:0.3rem;">★★★★☆ 8.7</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CATEGORIES ── -->
+  <section class="section" style="background:var(--bg2);">
+    <div class="section-header-row">
+      <div>
+        <span class="section-tag">Browse</span>
+        <h2 class="section-title">Shop by Category</h2>
+      </div>
+      <a href="categories.html" class="view-all">All categories →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;">
+      <a href="categories.html#laptops" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.5rem 1.2rem;text-decoration:none;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center;transition:border-color 0.2s,background 0.2s,transform 0.2s;" onmouseenter="this.style.transform='translateY(-3px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <span style="font-size:2.2rem;">💻</span>
+        <span style="font-weight:600;font-size:0.88rem;">Laptops</span>
+        <span style="font-size:0.72rem;color:var(--text-dim);">24 reviews</span>
+      </a>
+      <a href="categories.html#smartphones" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.5rem 1.2rem;text-decoration:none;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center;transition:border-color 0.2s,background 0.2s,transform 0.2s;" onmouseenter="this.style.transform='translateY(-3px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <span style="font-size:2.2rem;">📱</span>
+        <span style="font-weight:600;font-size:0.88rem;">Smartphones</span>
+        <span style="font-size:0.72rem;color:var(--text-dim);">31 reviews</span>
+      </a>
+      <a href="categories.html#audio" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.5rem 1.2rem;text-decoration:none;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center;transition:border-color 0.2s,background 0.2s,transform 0.2s;" onmouseenter="this.style.transform='translateY(-3px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <span style="font-size:2.2rem;">🎧</span>
+        <span style="font-weight:600;font-size:0.88rem;">Headphones</span>
+        <span style="font-size:0.72rem;color:var(--text-dim);">18 reviews</span>
+      </a>
+      <a href="categories.html#wearables" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.5rem 1.2rem;text-decoration:none;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center;transition:border-color 0.2s,background 0.2s,transform 0.2s;" onmouseenter="this.style.transform='translateY(-3px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <span style="font-size:2.2rem;">⌚</span>
+        <span style="font-weight:600;font-size:0.88rem;">Wearables</span>
+        <span style="font-size:0.72rem;color:var(--text-dim);">14 reviews</span>
+      </a>
+      <a href="categories.html#gaming" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.5rem 1.2rem;text-decoration:none;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center;transition:border-color 0.2s,background 0.2s,transform 0.2s;" onmouseenter="this.style.transform='translateY(-3px)';this.style.borderColor='var(--gold-dim)'" onmouseleave="this.style.transform='';this.style.borderColor='var(--border)'">
+        <span style="font-size:2.2rem;">🎮</span>
+        <span style="font-weight:600;font-size:0.88rem;">Gaming</span>
+        <span style="font-size:0.72rem;color:var(--text-dim);">20 reviews</span>
+      </a>
+      <a href="deals.html" style="background:linear-gradient(135deg,rgba(255,191,0,0.1),rgba(224,176,255,0.08));border:1px solid var(--gold-dim);border-radius:12px;padding:1.5rem 1.2rem;text-decoration:none;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center;transition:transform 0.2s;" onmouseenter="this.style.transform='translateY(-3px)'" onmouseleave="this.style.transform=''">
+        <span style="font-size:2.2rem;">🔥</span>
+        <span style="font-weight:700;font-size:0.88rem;color:var(--gold);">Hot Deals</span>
+        <span style="font-size:0.72rem;color:var(--text-dim);">Updated daily</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FEATURED REVIEWS ── -->
+  <section class="section" style="background:var(--bg);">
+    <div class="section-header-row">
+      <div>
+        <span class="section-tag">Top Picks</span>
+        <h2 class="section-title">Featured Reviews</h2>
+      </div>
+      <a href="categories.html" class="view-all">All reviews →</a>
+    </div>
+    <div class="grid-3">
+      <a href="article.html" class="review-card">
+        <div class="review-score">9.4</div>
+        <div class="review-icon">💻</div>
+        <div class="review-brand">Apple</div>
+        <div class="review-name">MacBook Air M3</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-summary">The best laptop for most people. Silent, fast, and built for an 18-hour day.</p>
+        <div class="pros-cons">
+          <ul class="pros"><span class="pros-label">Pros</span><li>18hr battery</li><li>Fanless design</li><li>Stunning display</li></ul>
+          <ul class="cons"><span class="cons-label">Cons</span><li>Pricey</li><li>Limited ports</li><li>No Face ID</li></ul>
+        </div>
+        <div class="amazon-btn">🛒 View on Amazon</div>
+        <div class="amazon-badge">* Affiliate link — commission at no extra cost to you</div>
+      </a>
+      <a href="article.html" class="review-card">
+        <div class="review-score">9.2</div>
+        <div class="review-icon">🎧</div>
+        <div class="review-brand">Sony</div>
+        <div class="review-name">WH-1000XM5</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-summary">Industry-leading ANC. 30-hour battery. The must-have headphone for commuters.</p>
+        <div class="pros-cons">
+          <ul class="pros"><span class="pros-label">Pros</span><li>Best-in-class ANC</li><li>30hr battery</li><li>Call quality</li></ul>
+          <ul class="cons"><span class="cons-label">Cons</span><li>Can't fold flat</li><li>Touch controls</li><li>High price</li></ul>
+        </div>
+        <div class="amazon-btn">🛒 View on Amazon</div>
+        <div class="amazon-badge">* Affiliate link — commission at no extra cost to you</div>
+      </a>
+      <a href="article.html" class="review-card">
+        <div class="review-score">8.9</div>
+        <div class="review-icon">⌚</div>
+        <div class="review-brand">Apple</div>
+        <div class="review-name">Apple Watch Series 10</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-summary">Thinner, faster, brighter. The best smartwatch for iPhone users by a wide margin.</p>
+        <div class="pros-cons">
+          <ul class="pros"><span class="pros-label">Pros</span><li>Thin & light</li><li>Great health tracking</li><li>watchOS polish</li></ul>
+          <ul class="cons"><span class="cons-label">Cons</span><li>1 day battery</li><li>iOS only</li><li>Expensive</li></ul>
+        </div>
+        <div class="amazon-btn">🛒 View on Amazon</div>
+        <div class="amazon-badge">* Affiliate link — commission at no extra cost to you</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── LATEST ARTICLES ── -->
+  <section class="section" style="background:var(--bg2);">
+    <div class="section-header-row">
+      <div>
+        <span class="section-tag">From the Blog</span>
+        <h2 class="section-title">Latest Articles</h2>
+      </div>
+      <a href="blog.html" class="view-all">All articles →</a>
+    </div>
+    <div class="grid-3">
+      <a href="article.html" class="post-card">
+        <div class="post-thumb t-laptops">💻</div>
+        <div class="post-body">
+          <span class="post-cat">Laptops</span>
+          <h3 class="post-title">MacBook Air M3 vs Dell XPS 15: Which Should You Buy in 2025?</h3>
+          <p class="post-excerpt">Two of the best laptops money can buy. We pit them head to head across 10 real-world tests.</p>
+          <div class="post-meta">Jun 5, 2025<div class="post-meta-dot"></div>10 min read</div>
+        </div>
+      </a>
+      <a href="article.html" class="post-card">
+        <div class="post-thumb t-gaming">🎮</div>
+        <div class="post-body">
+          <span class="post-cat">Gaming</span>
+          <h3 class="post-title">Best Gaming Headsets Under $100 — Ranked for 2025</h3>
+          <p class="post-excerpt">Great sound doesn't have to cost a fortune. We tested 8 budget headsets and ranked every one.</p>
+          <div class="post-meta">May 30, 2025<div class="post-meta-dot"></div>8 min read</div>
+        </div>
+      </a>
+      <a href="article.html" class="post-card">
+        <div class="post-thumb t-phones">📱</div>
+        <div class="post-body">
+          <span class="post-cat">Smartphones</span>
+          <h3 class="post-title">iPhone 16 vs Samsung Galaxy S25: Complete 2025 Comparison</h3>
+          <p class="post-excerpt">The two biggest phones of the year. Which one deserves your money? We have the answer.</p>
+          <div class="post-meta">May 22, 2025<div class="post-meta-dot"></div>12 min read</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── NEWSLETTER ── -->
+  <section style="background:linear-gradient(135deg,var(--bg3) 0%,var(--surface) 100%);border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);padding:5rem 7%;text-align:center;position:relative;overflow:hidden;">
+    <div style="position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(255,191,0,0.05) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;"></div>
+    <span class="section-tag">Newsletter</span>
+    <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.8rem);font-weight:700;letter-spacing:-0.02em;color:var(--text);margin:0.5rem auto 0.8rem;max-width:500px;">Get the best deals before they sell out.</h2>
+    <p style="color:var(--text-mid);max-width:420px;margin:0 auto 2rem;font-size:0.95rem;line-height:1.7;">Weekly deal alerts, new reviews, and buying guides — no spam, straight to your inbox.</p>
+    <div style="display:flex;max-width:420px;margin:0 auto;background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden;padding:4px;gap:4px;">
+      <input type="email" placeholder="your@email.com" style="flex:1;background:transparent;border:none;outline:none;padding:0.75rem 1rem;color:var(--text);font-family:var(--font-ui);font-size:0.875rem;"/>
+      <button style="background:var(--gold);color:var(--bg);border:none;cursor:pointer;padding:0.75rem 1.3rem;border-radius:5px;font-family:var(--font-ui);font-weight:700;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;transition:background 0.2s;" onmouseenter="this.style.background='var(--olive)'" onmouseleave="this.style.background='var(--gold)'">Subscribe</button>
+    </div>
+    <p style="font-size:0.7rem;color:var(--text-dim);margin-top:1rem;">No spam. Unsubscribe any time.</p>
+  </section>
+
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="shared.js"></script>
+</body>
+</html>
