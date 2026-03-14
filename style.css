@@ -324,16 +324,83 @@ html.dark .disclosure-bar { background: rgba(224,176,255,0.06); border-color: rg
 .anim-3 { animation: fadeUp 0.6s 0.25s both; }
 .anim-4 { animation: fadeUp 0.6s 0.35s both; }
 
+/* ── TABLET (max 900px) ── */
 @media (max-width: 900px) {
   .nav-center { display: none; }
   .nav-social { display: none; }
   .nav-hamburger { display: flex; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .section { padding: 4rem 5%; }
+  .section-sm { padding: 2.5rem 5%; }
 }
-@media (max-width: 600px) {
-  .footer-grid { grid-template-columns: 1fr; }
-  nav { padding: 0 4%; }
-  .section { padding: 3rem 4%; }
-  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+
+/* ── MOBILE (max 640px) ── */
+@media (max-width: 640px) {
+  /* Nav */
+  nav { padding: 0 4%; gap: 0.8rem; height: 60px; }
+  .nav-logo { font-size: 1.25rem; }
+  .nav-deals-btn { display: none; }
+  .page { padding-top: 60px; }
+  .mobile-menu { top: 60px; }
+
+  /* Typography */
+  .section-title { font-size: 1.6rem; }
+  .section-sub { font-size: 0.88rem; }
+
+  /* Layout */
+  .section { padding: 2.5rem 4%; }
+  .section-sm { padding: 2rem 4%; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; gap: 1rem; }
+
+  /* Hero — stack on mobile */
+  #home-hero {
+    grid-template-columns: 1fr !important;
+    padding: 2rem 4% 3rem !important;
+    min-height: auto !important;
+    gap: 2rem !important;
+  }
+  #home-hero-visual { display: none !important; }
+  #home-hero h1 { font-size: 2.4rem !important; }
+  #home-hero .hero-stats { gap: 1.5rem !important; }
+
+  /* Review cards */
+  .review-card { padding: 1.2rem; }
+  .review-score { width: 40px; height: 40px; font-size: 0.9rem; }
+  .pros-cons { flex-direction: column; gap: 0.6rem; }
+
+  /* Post cards */
+  .post-thumb { height: 130px; font-size: 2.2rem; }
+
+  /* Article sidebar — hide on mobile */
+  .article-layout { grid-template-columns: 1fr !important; }
+  .article-sidebar { display: none !important; }
+
+  /* About/contact page — stack */
+  .about-contact-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
+
+  /* Deals — deal of day */
+  .deal-of-day-grid { grid-template-columns: 1fr !important; text-align: center; }
+  .deal-of-day-price { text-align: left !important; }
+
+  /* Forms */
+  .name-grid { grid-template-columns: 1fr !important; }
+
+  /* Footer */
+  .footer-bottom { flex-direction: column; gap: 0.3rem; text-align: center; }
+
+  /* Buttons */
+  .btn { padding: 0.75rem 1.4rem; font-size: 0.75rem; }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+
+  /* Section headers */
+  .section-header-row { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+}
+
+/* ── SMALL PHONES (max 380px) ── */
+@media (max-width: 380px) {
+  .nav-logo { font-size: 1.1rem; }
+  .section { padding: 2rem 3.5%; }
+  .review-card { padding: 1rem; }
+  .section-title { font-size: 1.4rem; }
 }
